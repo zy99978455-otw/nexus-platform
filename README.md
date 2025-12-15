@@ -31,7 +31,7 @@ The system follows the **Monorepo** pattern and adopts **Go-Zero** as the micros
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Go 1.20+
+- Go 1.24+
 - Docker & Docker Compose
 - Goctl (Go-Zero tools)
 
